@@ -70,7 +70,8 @@
     "test-point-rerouter",
     "basic-usbc-devices",
     "nema17-motor-controller",
-    "compute-differential-pair-phase-skew"
+    "compute-differential-pair-phase-skew",
+    "3d-viewer-placement-editor"
   ],
   "@tscircuit/internal-dynamic-import": [
     "schematic-viewer",
@@ -143,7 +144,8 @@
     "fanout-solver",
     "implicit-copper-pour-solver",
     "dataset-fanout31-am62l",
-    "pcb-trace-linter"
+    "pcb-trace-linter",
+    "3d-viewer-placement-editor"
   ],
   "@tscircuit/circuit-json-schematic-placement-analysis": [
     "schematic-viewer",
@@ -312,7 +314,8 @@
     "infer-sch-symbol",
     "single-layer-grid-router",
     "signal-integrity-pipeline",
-    "compute-differential-pair-phase-skew"
+    "compute-differential-pair-phase-skew",
+    "3d-viewer-placement-editor"
   ],
   "@tscircuit/eagle-xml-converter": [
     "pcb-viewer"
@@ -508,7 +511,8 @@
     "fanout-solver",
     "implicit-copper-pour-solver",
     "dataset-fanout31-am62l",
-    "pcb-trace-linter"
+    "pcb-trace-linter",
+    "3d-viewer-placement-editor"
   ],
   "@tscircuit/create-fdm-enclosure": [
     "tscircuit",
@@ -607,7 +611,8 @@
     "fanout-solver",
     "implicit-copper-pour-solver",
     "dataset-fanout31-am62l",
-    "pcb-trace-linter"
+    "pcb-trace-linter",
+    "3d-viewer-placement-editor"
   ],
   "@tscircuit/infgrid-ijump-astar": [
     "tscircuit",
@@ -662,7 +667,8 @@
     "fanout-solver",
     "implicit-copper-pour-solver",
     "dataset-fanout31-am62l",
-    "pcb-trace-linter"
+    "pcb-trace-linter",
+    "3d-viewer-placement-editor"
   ],
   "@tscircuit/modelprinter": [
     "tscircuit",
@@ -908,7 +914,8 @@
     "circuit-preview",
     "arduino-uno-with-re-routing-demo",
     "monaco-code-editor",
-    "datasheet-to-tscircuit"
+    "datasheet-to-tscircuit",
+    "3d-viewer-placement-editor"
   ],
   "@tscircuit/assembly-viewer": [
     "tscircuit.com",
