@@ -835,7 +835,8 @@
   ],
   "@tscircuit/dogbone-solver": [
     "core",
-    "eval"
+    "eval",
+    "bus-lanes-solver"
   ],
   "@tscircuit/implicit-copper-pour-solver": [
     "core",
