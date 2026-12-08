@@ -53,6 +53,7 @@
     "pads-to-circuit-json",
     "altium-to-circuit-json",
     "easyeda-to-circuit-json",
+    "circuit-json-to-altium",
     "route-styler",
     "implicit-copper-pour-solver",
     "dataset-srj29-drc-corrections",
