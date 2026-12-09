@@ -72,7 +72,8 @@
     "basic-usbc-devices",
     "nema17-motor-controller",
     "compute-differential-pair-phase-skew",
-    "3d-viewer-placement-editor"
+    "3d-viewer-placement-editor",
+    "emi-check"
   ],
   "@tscircuit/internal-dynamic-import": [
     "schematic-viewer",
@@ -254,7 +255,8 @@
     "simulate-return-current",
     "tscircuit-standalone",
     "infer-sch-symbol",
-    "test-point-rerouter"
+    "test-point-rerouter",
+    "emi-check"
   ],
   "@tscircuit/circuit-json-webgpu": [
     "pcb-viewer",
@@ -393,7 +395,8 @@
     "bga-escape-routing-solver",
     "signal-integrity-pipeline",
     "test-point-rerouter",
-    "cad-collision-checking"
+    "cad-collision-checking",
+    "emi-check"
   ],
   "@tscircuit/builder": [
     "compiler",
@@ -984,6 +987,9 @@
   ],
   "@tscircuit/fabricator-drc": [
     "eval"
+  ],
+  "@tscircuit/pcb-stackup-viewer": [
+    "runframe"
   ],
   "@tscircuit/fake-snippets": [
     "runframe",
