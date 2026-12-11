@@ -892,7 +892,8 @@
   ],
   "@tscircuit/jscad-to-manifold": [
     "core",
-    "eval"
+    "eval",
+    "prints"
   ],
   "@tscircuit/core-ddr-benchmark": [
     "core",
@@ -999,6 +1000,9 @@
   "@tscircuit/file-server": [
     "runframe",
     "cli"
+  ],
+  "@tscircuit/simulation-charts-viewer": [
+    "runframe"
   ],
   "@tscircuit/check-shorts": [
     "cli"
