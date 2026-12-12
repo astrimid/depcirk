@@ -48,6 +48,7 @@
     "fake-ul-kicad-proxy",
     "dataset-srj22",
     "check-shorts",
+    "datasheet-to-tscircuit",
     "dataset-srj24",
     "fanout-solver",
     "pads-to-circuit-json",
@@ -437,6 +438,7 @@
     "dataset-srj20",
     "dataset-srj22",
     "dataset-srj23-partially-routed-subcircuits",
+    "datasheet-to-tscircuit",
     "dataset-srj24",
     "power-trace-expander",
     "length-matching-post-process",
@@ -478,6 +480,7 @@
     "effort-benchmark",
     "dataset-srj18",
     "dataset-srj22",
+    "datasheet-to-tscircuit",
     "dataset-srj24",
     "rp2040-motor-controller",
     "dataset-srj27-power-traces",
@@ -577,6 +580,7 @@
     "dataset-srj18",
     "fast-footprint-compare",
     "circuit-json-to-footprinter",
+    "datasheet-to-tscircuit",
     "dataset-srj24",
     "rp2040-motor-controller",
     "fanout-solver",
@@ -947,7 +951,8 @@
   ],
   "@tscircuit/drawing-viewer": [
     "tscircuit.com",
-    "runframe"
+    "runframe",
+    "datasheet-to-tscircuit"
   ],
   "@tscircuit/fake-stripe": [
     "tscircuit.com",
@@ -963,9 +968,15 @@
   "@tscircuit/order-dialog": [
     "tscircuit.com"
   ],
+  "@tscircuit/simulation-charts-viewer": [
+    "tscircuit.com",
+    "runframe",
+    "datasheet-to-tscircuit"
+  ],
   "@tscircuit/system-block-viewer": [
     "tscircuit.com",
-    "runframe"
+    "runframe",
+    "datasheet-to-tscircuit"
   ],
   "@tscircuit/featured-snippets": [
     "prompt-benchmarks"
@@ -1000,9 +1011,6 @@
   "@tscircuit/file-server": [
     "runframe",
     "cli"
-  ],
-  "@tscircuit/simulation-charts-viewer": [
-    "runframe"
   ],
   "@tscircuit/check-shorts": [
     "cli"
