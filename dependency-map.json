@@ -997,9 +997,6 @@
   "@tscircuit/fabricator-drc": [
     "eval"
   ],
-  "@tscircuit/pcb-stackup-viewer": [
-    "runframe"
-  ],
   "@tscircuit/fake-snippets": [
     "runframe",
     "cli",
@@ -1008,6 +1005,9 @@
   "@tscircuit/file-server": [
     "runframe",
     "cli"
+  ],
+  "@tscircuit/pcb-stackup-viewer": [
+    "runframe"
   ],
   "@tscircuit/check-shorts": [
     "cli"
