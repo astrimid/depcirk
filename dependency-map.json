@@ -255,6 +255,7 @@
     "simulate-return-current",
     "tscircuit-standalone",
     "infer-sch-symbol",
+    "bga-escape-routing-solver",
     "test-point-rerouter"
   ],
   "@tscircuit/circuit-json-webgpu": [
