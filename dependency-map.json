@@ -395,7 +395,8 @@
     "bga-escape-routing-solver",
     "signal-integrity-pipeline",
     "test-point-rerouter",
-    "cad-collision-checking"
+    "cad-collision-checking",
+    "interconnect-autorouter"
   ],
   "@tscircuit/builder": [
     "compiler",
@@ -494,7 +495,8 @@
     "test-point-rerouter",
     "tscircuitboy-advance",
     "basic-usbc-devices",
-    "compute-differential-pair-phase-skew"
+    "compute-differential-pair-phase-skew",
+    "interconnect-autorouter"
   ],
   "@tscircuit/cli": [
     "tscircuit",
